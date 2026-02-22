@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>{% block title %}My App{% endblock %}</title>
+</head>
+<body>
+
+    <header>
+        <h1>Users App</h1>
+        <nav>
+            <a href="/users/">Users</a>
+        </nav>
+        <hr>
+    </header>
+
+    <main>
+        {% block content %}
+        {% endblock %}
+    </main>
+
+    <footer>
+        <hr>
+        <p>© 2026 My Project</p>
+    </footer>
+
+</body>
+</html>
